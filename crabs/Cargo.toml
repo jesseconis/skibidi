@@ -1,0 +1,8 @@
+[package]
+name = "crabs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+fs_extra = "1.3.0"
+xcap = "0.7.0"
